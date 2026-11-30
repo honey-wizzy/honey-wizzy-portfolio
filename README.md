@@ -1,2 +1,2 @@
-# honey-wizzy-portfolio-old
+# honey-wizzy-portfolio-initial
 My personal developer portfolio website 
